@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "description": "Comparación de metal tiers para Covered California 2026. Multiplicadores relativos al benchmark Silver (SLCSP). Beneficios CSR por nivel de FPL.",
+    "sources": [
+      "45 CFR 156.140 (Actuarial Value requirements)",
+      "CMS AV Calculator 2026",
+      "Covered California 2026 Benefit Design (standardized plans)",
+      "IRS applicable percentages post-ARPA"
+    ],
+    "important_notes": [
+      "Los multiplicadores son promedios CA. La prima real varía por carrier y región — verificar en CoveredCA.com Shop & Compare.",
+      "El APTC siempre se calcula sobre el benchmark Silver (SLCSP). El mismo dólar de subsidio aplica a cualquier tier.",
+      "CSR solo aplica a planes Silver. Si el cliente elige Bronze o Gold, NO recibe CSR aunque sea elegible.",
+      "Platinum rara vez vale la pena a menos que el cliente tenga gastos médicos altos y predecibles."
+    ],
+    "aptc_rule": "APTC = max(0, benchmark_silver_annual - MAGI × contribution_pct%). Este monto fijo se aplica al tier que elija el cliente.",
+    "csr_rule": "CSR solo en Silver. Si FPL 100-250%, elegir Silver es casi siempre superior a Bronze en valor total."
+  },
+  "tier_multipliers_vs_benchmark_silver": {
+    "bronze": {
+      "multiplier": 0.70,
+      "note": "Rango típico CA: 0.65–0.75. Verificar con carrier."
+    },
+    "silver_benchmark": {
+      "multiplier": 1.00,
+      "note": "Precio base para cálculo de APTC"
+    },
+    "gold": {
+      "multiplier": 1.33,
+      "note": "Rango típico CA: 1.25–1.40. Verificar con carrier."
+    },
+    "platinum": {
+      "multiplier": 1.58,
+      "note": "Rango típico CA: 1.50–1.65. Pocas aseguradoras lo ofrecen en todas las regiones."
+    }
+  },
+  "tiers": [
+    {
+      "id": "bronze",
+      "label": "Bronze",
+      "actuarial_value_pct": 60,
+      "csr_level": null,
+      "fpl_range_required": null,
+      "deductible_range": "$5,800 – $7,500",
+      "oop_max": "$9,100",
+      "copay_primary_care": "$60 – $90 tras deducible",
+      "copay_specialist": "$80 – $120 tras deducible",
+      "rx_generic": "$20 – $50",
+      "color": "orange",
+      "recommendation_note": "Prima más baja. Útil si el subsidio lo hace $0/mes y el cliente es saludable. Riesgo alto por deducible elevado.",
+      "best_for": "Clientes jóvenes y sanos, 250–400% FPL donde el subsidio cubre casi toda la prima Silver"
+    },
+    {
+      "id": "silver_csr94",
+      "label": "Silver CSR94",
+      "actuarial_value_pct": 94,
+      "csr_level": "CSR94",
+      "fpl_range_required": "100–150%",
+      "deductible_range": "$0 – $250",
+      "oop_max": "$1,400 – $2,500",
+      "copay_primary_care": "$5 – $15",
+      "copay_specialist": "$10 – $25",
+      "rx_generic": "$3 – $10",
+      "color": "green",
+      "recommendation_note": "Mejor valor posible en el mercado individual. Casi igual a un PPO de empresa.",
+      "best_for": "Clientes 100–150% FPL. SIEMPRE elegir Silver sobre Bronze en este rango."
+    },
+    {
+      "id": "silver_csr87",
+      "label": "Silver CSR87",
+      "actuarial_value_pct": 87,
+      "csr_level": "CSR87",
+      "fpl_range_required": "150–200%",
+      "deductible_range": "$500 – $1,000",
+      "oop_max": "$3,000 – $4,500",
+      "copay_primary_care": "$15 – $30",
+      "copay_specialist": "$30 – $50",
+      "rx_generic": "$5 – $15",
+      "color": "blue",
+      "recommendation_note": "Excelente cobertura. La diferencia de prima vs Bronze vale la pena por el deducible 6x menor.",
+      "best_for": "Clientes 150–200% FPL. Casi siempre superior a Bronze."
+    },
+    {
+      "id": "silver_csr73",
+      "label": "Silver CSR73",
+      "actuarial_value_pct": 73,
+      "csr_level": "CSR73",
+      "fpl_range_required": "200–250%",
+      "deductible_range": "$2,000 – $3,500",
+      "oop_max": "$6,000 – $7,500",
+      "copay_primary_care": "$35 – $55",
+      "copay_specialist": "$55 – $80",
+      "rx_generic": "$10 – $20",
+      "color": "teal",
+      "recommendation_note": "Marginalmente mejor que Silver estándar. Evaluar si Gold es alcanzable con el subsidio.",
+      "best_for": "Clientes 200–250% FPL. Revisar si Gold cuesta poco más."
+    },
+    {
+      "id": "silver_standard",
+      "label": "Silver (sin CSR)",
+      "actuarial_value_pct": 70,
+      "csr_level": null,
+      "fpl_range_required": "250%+",
+      "deductible_range": "$3,000 – $4,500",
+      "oop_max": "$8,700 – $9,100",
+      "copay_primary_care": "$40 – $65",
+      "copay_specialist": "$65 – $100",
+      "rx_generic": "$15 – $25",
+      "color": "gray",
+      "recommendation_note": "Base para el cálculo del subsidio. Si el neto es similar a Bronze, considera Gold por mejor deducible.",
+      "best_for": "Clientes 250–400% FPL que quieren equilibrio entre prima y cobertura"
+    },
+    {
+      "id": "gold",
+      "label": "Gold",
+      "actuarial_value_pct": 80,
+      "csr_level": null,
+      "fpl_range_required": null,
+      "deductible_range": "$500 – $1,500",
+      "oop_max": "$5,000 – $6,500",
+      "copay_primary_care": "$25 – $40",
+      "copay_specialist": "$50 – $70",
+      "rx_generic": "$10 – $20",
+      "color": "yellow",
+      "recommendation_note": "Prima más alta pero deducible mucho menor. Vale la pena si usa el seguro con frecuencia.",
+      "best_for": "Clientes con condiciones crónicas, familia con hijos, 250–400% FPL"
+    },
+    {
+      "id": "platinum",
+      "label": "Platinum",
+      "actuarial_value_pct": 90,
+      "csr_level": null,
+      "fpl_range_required": null,
+      "deductible_range": "$0 – $500",
+      "oop_max": "$2,500 – $4,000",
+      "copay_primary_care": "$15 – $25",
+      "copay_specialist": "$30 – $50",
+      "rx_generic": "$5 – $15",
+      "color": "purple",
+      "recommendation_note": "Prima más alta del mercado. Solo vale si el cliente tiene gastos médicos altos y predecibles.",
+      "best_for": "Clientes con uso médico alto y predecible, sin acceso a CSR"
+    }
+  ]
+}

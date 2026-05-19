@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "description": "Cost-Sharing Reduction (CSR) eligibility levels - Enhanced Silver plans en Covered California que reducen deducibles y copagos sin afectar la prima",
+    "source": "ACA Section 1402 + Covered California Enhanced Silver program",
+    "plan_year": 2026,
+    "important": "California EXPANDIÓ los CSR levels más allá del federal estándar usando fondos estatales. Ver csr_levels.california_enhanced para detalles.",
+    "key_concept": "El cliente DEBE elegir un plan Silver para recibir CSR. Bronze/Gold/Platinum no aplican."
+  },
+  "csr_levels_federal_standard": [
+    {
+      "level": "CSR 94",
+      "actuarial_value": 94,
+      "fpl_band": "100-150%",
+      "description": "Mejores beneficios. Deducible típicamente $0-$75. Copagos muy bajos.",
+      "eligible_if_fpl_pct_between": [100, 150]
+    },
+    {
+      "level": "CSR 87",
+      "actuarial_value": 87,
+      "fpl_band": "150-200%",
+      "description": "Beneficios mejorados. Deducible bajo, copagos moderados.",
+      "eligible_if_fpl_pct_between": [150, 200]
+    },
+    {
+      "level": "CSR 73",
+      "actuarial_value": 73,
+      "fpl_band": "200-250%",
+      "description": "Beneficios mejorados modestamente vs Silver estándar (70 AV).",
+      "eligible_if_fpl_pct_between": [200, 250]
+    }
+  ],
+  "csr_levels_california_enhanced": {
+    "description": "California usa fondos estatales para extender CSR a niveles de ingreso más altos que el federal estándar.",
+    "2026_status": "Verificar coveredca.com para enhanced CSR thresholds 2026",
+    "where_to_check": "https://www.coveredca.com/learning-center/financial-help/"
+  }
+}

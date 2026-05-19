@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "description": "Applicable Percentage Table for IRC Section 36B for taxable year 2026 - post ARPA/IRA expiration. Determina qué porcentaje del MAGI el cliente debe contribuir al benchmark Silver plan.",
+    "source": "IRS Revenue Procedure 2025-25 (irs.gov/pub/irs-drop/rp-25-25.pdf)",
+    "tax_year": 2026,
+    "plan_year": 2026,
+    "important_change": "Los subsidios mejorados (ARPA) expiraron 12/31/2025. Para 2026, regresó el cliff en 400% FPL. Sin subsidio si MAGI > 400% FPL.",
+    "required_contribution_percentage_for_employer_coverage_affordability": 9.96,
+    "last_updated": "2025-07"
+  },
+  "applicable_percentage_table": [
+    {
+      "fpl_band_min_pct": 0,
+      "fpl_band_max_pct": 133,
+      "initial_percentage": 2.10,
+      "final_percentage": 2.10,
+      "interpolation": "flat"
+    },
+    {
+      "fpl_band_min_pct": 133,
+      "fpl_band_max_pct": 150,
+      "initial_percentage": 3.14,
+      "final_percentage": 4.19,
+      "interpolation": "linear"
+    },
+    {
+      "fpl_band_min_pct": 150,
+      "fpl_band_max_pct": 200,
+      "initial_percentage": 4.19,
+      "final_percentage": 6.60,
+      "interpolation": "linear"
+    },
+    {
+      "fpl_band_min_pct": 200,
+      "fpl_band_max_pct": 250,
+      "initial_percentage": 6.60,
+      "final_percentage": 8.44,
+      "interpolation": "linear"
+    },
+    {
+      "fpl_band_min_pct": 250,
+      "fpl_band_max_pct": 300,
+      "initial_percentage": 8.44,
+      "final_percentage": 9.96,
+      "interpolation": "linear"
+    },
+    {
+      "fpl_band_min_pct": 300,
+      "fpl_band_max_pct": 400,
+      "initial_percentage": 9.96,
+      "final_percentage": 9.96,
+      "interpolation": "flat"
+    },
+    {
+      "fpl_band_min_pct": 400,
+      "fpl_band_max_pct": null,
+      "initial_percentage": null,
+      "final_percentage": null,
+      "interpolation": "no_subsidy",
+      "note": "Sin Premium Tax Credit. Cliff. Cliente paga prima completa."
+    }
+  ]
+}

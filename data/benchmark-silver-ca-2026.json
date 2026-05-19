@@ -1,0 +1,183 @@
+{
+  "_meta": {
+    "description": "Second-Lowest-Cost Silver Plan (BENCHMARK) premiums for Covered California 2026, by rating region. Prices for 40-year-old, single, used as base for APTC calculation.",
+    "source": "Covered California Outreach & Sales Open Enrollment 2026 Plan Information, September 2025 (hbex.coveredca.com/toolkit/downloads/CCA_26_Regional_Bronze_and_Silver_Rates.pdf)",
+    "plan_year": 2026,
+    "base_age": 40,
+    "status": "Preliminary - rates subject to DMHC regulatory review at time of source",
+    "ca_state_subsidy_2026": "El crédito universal de $1/mes fue REEMPLAZADO en 2026 por un programa de $190M para clientes hasta 165% FPL (~$45/mes promedio). NO es universal. Solo aplica a ingresos 100-165% FPL. Fuente: hbex.coveredca.com/stakeholders/PDFs/2026-02_StatePremiumSub_PolicyExplainer-Final.pdf",
+    "ca_state_subsidy_income_limit_single": 25823,
+    "ca_state_subsidy_income_limit_family_4": 53048,
+    "data_completeness_note": "Solo 14 regiones incluidas. Para regiones 4, 5, 7, 8, 14 usar Covered California Shop & Compare directamente.",
+    "age_adjustment": "Para edades distintas a 40, multiplicar por age rating factor (ver age-rating-factors-2026.json)"
+  },
+  "regions": [
+    {
+      "region": 1,
+      "counties": ["Butte","Humboldt","Shasta","Tehama","Glenn","Trinity","Del Norte","Lake","Lassen","Mendocino","Modoc","Nevada","Plumas","Sierra","Siskiyou","Sutter","Yuba"],
+      "benchmark_silver_monthly_age_40": 838,
+      "benchmark_carrier": "Blue Shield PPO",
+      "lowest_silver_monthly_age_40": 791,
+      "lowest_silver_carrier": "Anthem EPO",
+      "data_available": true
+    },
+    {
+      "region": 2,
+      "counties": ["Sonoma","Marin","Napa","Solano"],
+      "benchmark_silver_monthly_age_40": 644,
+      "benchmark_carrier": "Kaiser",
+      "lowest_silver_monthly_age_40": 632,
+      "lowest_silver_carrier": "Western Health Advantage",
+      "data_available": true
+    },
+    {
+      "region": 3,
+      "counties": ["Sacramento","Placer","El Dorado","Yolo"],
+      "benchmark_silver_monthly_age_40": 638,
+      "benchmark_carrier": "Kaiser",
+      "lowest_silver_monthly_age_40": 611,
+      "lowest_silver_carrier": "Western Health Advantage",
+      "data_available": true
+    },
+    {
+      "region": 4,
+      "counties": ["Contra Costa"],
+      "benchmark_silver_monthly_age_40": 700,
+      "benchmark_carrier": "Estimated",
+      "data_available": false,
+      "note": "Datos no disponibles en source. Estimado - verificar en CoveredCA.com Shop & Compare."
+    },
+    {
+      "region": 5,
+      "counties": ["San Francisco"],
+      "benchmark_silver_monthly_age_40": 750,
+      "benchmark_carrier": "Estimated",
+      "data_available": false,
+      "note": "Datos no disponibles en source. Estimado - verificar en CoveredCA.com Shop & Compare."
+    },
+    {
+      "region": 6,
+      "counties": ["Alameda"],
+      "benchmark_silver_monthly_age_40": 727,
+      "benchmark_carrier": "Blue Shield HMO",
+      "lowest_silver_monthly_age_40": 649,
+      "lowest_silver_carrier": "Kaiser",
+      "data_available": true
+    },
+    {
+      "region": 7,
+      "counties": ["San Mateo"],
+      "benchmark_silver_monthly_age_40": 720,
+      "benchmark_carrier": "Estimated",
+      "data_available": false,
+      "note": "Datos no disponibles en source. Estimado - verificar en CoveredCA.com Shop & Compare."
+    },
+    {
+      "region": 8,
+      "counties": ["Santa Clara"],
+      "benchmark_silver_monthly_age_40": 700,
+      "benchmark_carrier": "Estimated",
+      "data_available": false,
+      "note": "Datos no disponibles en source. Estimado - verificar en CoveredCA.com Shop & Compare."
+    },
+    {
+      "region": 9,
+      "counties": ["Monterey","San Benito","Santa Cruz"],
+      "benchmark_silver_monthly_age_40": 889,
+      "benchmark_carrier": "Blue Shield HMO",
+      "lowest_silver_monthly_age_40": 637,
+      "lowest_silver_carrier": "Kaiser",
+      "data_available": true
+    },
+    {
+      "region": 10,
+      "counties": ["San Joaquin","Stanislaus","Merced","Mariposa","Tulare"],
+      "benchmark_silver_monthly_age_40": 621,
+      "benchmark_carrier": "Anthem EPO",
+      "lowest_silver_monthly_age_40": 587,
+      "lowest_silver_carrier": "Kaiser",
+      "data_available": true
+    },
+    {
+      "region": 11,
+      "counties": ["Fresno","Kings","Madera"],
+      "benchmark_silver_monthly_age_40": 559,
+      "benchmark_carrier": "Kaiser",
+      "lowest_silver_monthly_age_40": 558,
+      "lowest_silver_carrier": "Blue Shield PPO",
+      "data_available": true
+    },
+    {
+      "region": 12,
+      "counties": ["Ventura","Santa Barbara","San Luis Obispo"],
+      "benchmark_silver_monthly_age_40": 630,
+      "benchmark_carrier": "Kaiser",
+      "lowest_silver_monthly_age_40": 626,
+      "lowest_silver_carrier": "Blue Shield HMO",
+      "data_available": true
+    },
+    {
+      "region": 13,
+      "counties": ["Imperial","Inyo","Mono"],
+      "benchmark_silver_monthly_age_40": 581,
+      "benchmark_carrier": "Health Net HMO",
+      "lowest_silver_monthly_age_40": 533,
+      "lowest_silver_carrier": "Molina",
+      "data_available": true
+    },
+    {
+      "region": 14,
+      "counties": ["Kern"],
+      "benchmark_silver_monthly_age_40": 580,
+      "benchmark_carrier": "Estimated",
+      "data_available": false,
+      "note": "Datos no disponibles en source. Estimado - verificar en CoveredCA.com Shop & Compare."
+    },
+    {
+      "region": 15,
+      "counties": ["Los Angeles (Este)"],
+      "benchmark_silver_monthly_age_40": 463,
+      "benchmark_carrier": "Health Net HMO",
+      "lowest_silver_monthly_age_40": 392,
+      "lowest_silver_carrier": "L.A. Care",
+      "data_available": true
+    },
+    {
+      "region": 16,
+      "counties": ["Los Angeles (Oeste)"],
+      "benchmark_silver_monthly_age_40": 459,
+      "benchmark_carrier": "Molina",
+      "lowest_silver_monthly_age_40": 415,
+      "lowest_silver_carrier": "L.A. Care",
+      "data_available": true
+    },
+    {
+      "region": 17,
+      "counties": ["Riverside","San Bernardino"],
+      "benchmark_silver_monthly_age_40": 464,
+      "benchmark_carrier": "Molina",
+      "lowest_silver_monthly_age_40": 453,
+      "lowest_silver_carrier": "Health Net HMO",
+      "data_available": true
+    },
+    {
+      "region": 18,
+      "counties": ["Orange"],
+      "benchmark_silver_monthly_age_40": 521,
+      "benchmark_carrier": "Blue Shield HMO",
+      "lowest_silver_monthly_age_40": 516,
+      "lowest_silver_carrier": "Anthem HMO",
+      "data_available": true
+    },
+    {
+      "region": 19,
+      "counties": ["San Diego"],
+      "benchmark_silver_monthly_age_40": 490,
+      "benchmark_carrier": "Molina",
+      "lowest_silver_monthly_age_40": 475,
+      "lowest_silver_carrier": "Sharp Premier",
+      "data_available": true,
+      "note": "Zona principal - Encinitas y todo SD County están aquí."
+    }
+  ]
+}

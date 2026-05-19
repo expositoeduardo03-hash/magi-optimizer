@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "description": "Federal Poverty Level guidelines 2026 - USADAS para subsidios de Premium Tax Credit del plan year 2027 (open enrollment Nov 2026-Jan 2027)",
+    "source": "HHS ASPE 2026 Poverty Guidelines (published January 2026)",
+    "applies_to_plan_year": 2027,
+    "applies_to_state": "48 contiguous states + DC",
+    "last_updated": "2026-01",
+    "notes": "El aumento vs 2025 fue ~2%, reflejando inflación CPI-U. Verificar en aspe.hhs.gov antes del open enrollment 2027."
+  },
+  "annual_100_fpl": {
+    "1": 15960,
+    "2": 21640,
+    "3": 27320,
+    "4": 33000,
+    "5": 38680,
+    "6": 44360,
+    "7": 50040,
+    "8": 55720,
+    "additional_person": 5680
+  },
+  "monthly_100_fpl": {
+    "1": 1330,
+    "2": 1803,
+    "3": 2277,
+    "4": 2750,
+    "5": 3223,
+    "6": 3697,
+    "7": 4170,
+    "8": 4643
+  },
+  "key_thresholds_for_household_size_1": {
+    "138_pct_medicaid_expansion": 22025,
+    "150_pct": 23940,
+    "200_pct": 31920,
+    "250_pct": 39900,
+    "300_pct": 47880,
+    "400_pct_subsidy_cliff": 63840
+  },
+  "key_thresholds_for_household_size_4": {
+    "138_pct_medicaid_expansion": 45540,
+    "150_pct": 49500,
+    "200_pct": 66000,
+    "250_pct": 82500,
+    "300_pct": 99000,
+    "400_pct_subsidy_cliff": 132000
+  }
+}

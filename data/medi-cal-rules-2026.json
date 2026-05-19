@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "description": "Reglas de Medi-Cal eligibility y transiciones entre Medi-Cal y Covered California para 2026",
+    "sources": [
+      "DHCS California - Modified Adjusted Gross Income (MAGI) Medi-Cal",
+      "Covered California Eligibility Guidelines 2026"
+    ],
+    "plan_year": 2026,
+    "important_note": "California es un estado que expandió Medicaid. Adultos hasta 138% FPL califican para Medi-Cal."
+  },
+  "medi_cal_magi_thresholds_2026": {
+    "uses_fpl": "2025 FPL (mismo que ACA subsidies para enrollment 2026)",
+    "adults_19_to_64": {
+      "fpl_threshold_pct": 138,
+      "income_limit_household_size_1_annual": 21597,
+      "income_limit_household_size_4_annual": 44367,
+      "note": "Si MAGI < 138% FPL, NO califica para APTC. Debe ir a Medi-Cal."
+    },
+    "children_0_to_18": {
+      "fpl_threshold_pct": 266,
+      "note": "Niños tienen umbral mucho más alto. Pueden estar en Medi-Cal aunque sus padres estén en Covered California."
+    },
+    "pregnant_women": {
+      "fpl_threshold_pct": 213,
+      "note": "Embarazadas tienen umbral más alto que adultos no embarazadas."
+    }
+  },
+  "important_rules": {
+    "rule_1_no_double_subsidy": "Si calificas para Medi-Cal, NO recibes APTC. Son mutuamente excluyentes.",
+    "rule_2_medi_cal_uses_current_income": "Medi-Cal usa ingreso ACTUAL (mensual). ACA usa ingreso PROYECTADO anual.",
+    "rule_3_mixed_household_common": "Padres en Covered California + hijos en Medi-Cal es muy común y válido.",
+    "rule_4_undocumented_2024_plus": "CA expandió Medi-Cal a TODOS independiente de status migratorio (enero 2024). Confirma en DHCS."
+  }
+}

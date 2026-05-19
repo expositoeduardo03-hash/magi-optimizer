@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "description": "Límites de contribución 2026 + lista COMPLETA de adjustments to income que reducen MAGI + items que SUMAN a MAGI para ACA",
+    "sources": [
+      "IRS Form 1040 Schedule 1 (Adjustments to Income)",
+      "IRS Notice 2025-67 (Retirement Plans)",
+      "IRS Revenue Procedure 2025-19 (HSA limits)",
+      "IRS News Release IR-2025-111",
+      "IRC Section 36B (ACA-specific MAGI definition)"
+    ],
+    "tax_year": 2026,
+    "last_updated": "2026-05",
+    "magi_formula_for_aca": "ACA_MAGI = AGI + tax_exempt_interest + foreign_earned_income_excluded + non_taxable_social_security_benefits",
+    "key_insights": [
+      "MAGI no es solo lo que QUITAS. También SUMAS 3 items al AGI.",
+      "MAGI es del HOUSEHOLD COMPLETO, no solo del filer principal.",
+      "Schedule C business expenses reducen net SE income ANTES de llegar al AGI. Es la palanca más grande para 1099."
+    ]
+  },
+  "items_that_INCREASE_magi_above_agi": {
+    "non_taxable_social_security_benefits": {
+      "description": "La PORCIÓN no gravable del SS también cuenta para ACA MAGI",
+      "common_misconception": "Si el SS no es taxable, no cuenta. FALSO - para ACA TODO el SS cuenta para MAGI.",
+      "relevance": "ALTA - padres mayores de tus clientes"
+    },
+    "tax_exempt_interest": {
+      "description": "Intereses de bonos municipales y similares"
+    },
+    "foreign_earned_income_excluded": {
+      "description": "Ingreso ganado en el extranjero que se excluyó"
+    }
+  },
+  "traditional_ira": {
+    "under_50": 7500,
+    "age_50_plus": 8600,
+    "form_line": "Schedule 1 Line 20",
+    "note": "Deductibilidad depende de si tiene workplace plan + nivel de income"
+  },
+  "roth_ira": {
+    "under_50": 7500,
+    "age_50_plus": 8600,
+    "note": "Roth IRA NO reduce MAGI - es post-tax. Solo informativo."
+  },
+  "sep_ira": {
+    "pct_net_self_employment": 25,
+    "max": 72000,
+    "form_line": "Schedule 1 Line 16",
+    "note": "Palanca más grande para 1099 con buen flujo de caja"
+  },
+  "solo_401k": {
+    "employee_under_50": 24500,
+    "employee_50_plus": 32500,
+    "employee_ages_60_to_63_secure2": 35750,
+    "total_max": 72000,
+    "form_line": "Schedule 1 Line 16",
+    "note": "Pre-tax reduce MAGI. Roth 401k NO reduce. SECURE 2.0: edades 60-63 tienen catch-up especial de $11,250 adicional."
+  },
+  "simple_ira": {
+    "under_50": 17000,
+    "age_50_plus": 20500,
+    "age_60_to_63_secure2": 22250,
+    "form_line": "Schedule 1 Line 16",
+    "note": "SECURE 2.0: edades 60-63 tienen catch-up especial de $5,250 adicional. Planes con 25+ empleados: límite base puede ser $18,100."
+  },
+  "hsa": {
+    "self_only": 4400,
+    "family": 8750,
+    "catch_up_55_plus": 1000,
+    "form_line": "Schedule 1 Line 13",
+    "requires_hdhp": true,
+    "note": "Triple beneficio fiscal. Para W-2 employees puede estar ya en Box 1."
+  },
+  "self_employed_health_insurance": {
+    "form_line": "Schedule 1 Line 17",
+    "description": "100% de health, dental, vision, LTC premium para SE + familia",
+    "circular_rule_warning": "Cálculo iterativo entre esta deducción y PTC. Form 8962. REFERIR A CPA/EA.",
+    "max": null
+  },
+  "student_loan_interest": {
+    "max": 2500,
+    "form_line": "Schedule 1 Line 21",
+    "phaseout_single": [85000, 100000],
+    "phaseout_mfj": [170000, 200000]
+  },
+  "self_employment_tax_deduction": {
+    "description": "1/2 of SE tax — automática para todo 1099/autoempleo",
+    "approximate_rate": "7.065% of net SE earnings",
+    "form_line": "Schedule 1 Line 15",
+    "note": "La calculadora la aplica automáticamente sobre ingresos 1099/autoempleo"
+  },
+  "traditional_401k_w2": {
+    "under_50": 24500,
+    "age_50_plus": 32500,
+    "note": "Pre-tax 401k ya está deducido del W-2 Box 1 ANTES de que el cliente lo vea. NO doble contar. Solo pedir ingreso bruto incluyendo contribución o neto - aclarar con cliente.",
+    "magi_impact": "Pre-tax reduce MAGI. Roth 401k NO reduce."
+  },
+  "alimony_paid": {
+    "form_line": "Schedule 1 Line 19a",
+    "note": "Solo divorcios pre-12/31/2018"
+  }
+}
