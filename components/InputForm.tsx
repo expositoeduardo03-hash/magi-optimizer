@@ -435,9 +435,11 @@ export default function InputForm({ onCalculate, benchmarkPremiumMonthly, onBenc
                   min={0}
                   max={max}
                   value={currentDeductions[key] || ''}
-                  onChange={(e) =>
-                    setCurrentDeductions((d) => ({ ...d, [key]: Number(e.target.value) }))
-                  }
+                  onChange={(e) => {
+                    const val = Number(e.target.value);
+                    setCurrentDeductions((d) => ({ ...d, [key]: val }));
+                    setProjectedDeductions((p) => ({ ...p, [key]: Math.max(p[key], val) }));
+                  }}
                   className="input-field w-32 text-right"
                   placeholder="$0"
                 />
